@@ -1,0 +1,22 @@
+/*
+ *Name: [Jake Perkins]
+ *UnityID: [jcperki3]
+ *Date: [April 23, 2026]
+ *Assignment: [Guided Lab 4]
+ *Description: [Guided lab assignment, about me]
+ */
+ 
+p {
+    font-family: Times;
+    font-size: 16px;
+    color: #DECAFF;
+}
+
+.table-border {
+    border: 1px solid #DECAFF;
+}
+
+#photo-resize {
+    max-width: 250px;
+    max-height: 300px;
+}
